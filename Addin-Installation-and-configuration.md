@@ -1,3 +1,8 @@
+# Table of Contents
+* [Addin Installation and Configuration](#addin-installation-and-configuration)
+  * [Installation](#installation)
+  * [Configuration](#configuration)
+
 # Addin Installation and Configuration
 ## Installation
 
