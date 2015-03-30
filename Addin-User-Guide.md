@@ -1,3 +1,9 @@
+# Table of Contents
+* [Addin User Guide](#addin-user-guide)
+  * [Installation](#installation)
+  * [Adding the addin page to the .NET client](#adding-the-addin-page-to-the-net-client)
+  * [Using the addin](#using-the-addin)
+
 # Addin User Guide
 ## Installation
 To install the addin, see the [Addin Installation and Configuration Guide](https://github.com/InteractiveIntelligence/HootsuiteIntegration/wiki/Addin-Installation-and-configuration)
