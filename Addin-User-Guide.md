@@ -14,7 +14,7 @@ To install the addin, see the [Addin Installation and Configuration Guide](https
   [[img/addin_usersguide_2.png]]
 
 ## Using the addin
-Hootsuite interactions in queue will show as generic interactions and will have the remote name set to the following format: "[Hootsuite][_<priority>_] _subject_". The example image has a priority of _Medium_ and a subject of _Opportunity for review_ and thusly the subject: "[Hootsuite][Medium] Opportunity for review"
+Hootsuite interactions in queue will show as generic interactions and will have the remote name set to the following format: "[Hootsuite][_\<priority>_] _subject_". The example image has a priority of _Medium_ and a subject of _Opportunity for review_ and thusly the subject: "[Hootsuite][Medium] Opportunity for review"
 
   [[img/addin_usersguide_3.png]]
 
