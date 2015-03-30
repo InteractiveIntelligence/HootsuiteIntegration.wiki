@@ -1,3 +1,15 @@
+# Table of Contents
+* [Developer's Guide](#developers-guide)
+  * [Overview](#overview)
+  * [Send To ININ Plugin](#send-to-inin-plugin)
+    * [Directory Structure](#directory-structure)
+    * [Process Overview](#process-overview)
+    * [Development Notes](#development-notes)
+  * [Hootsuite Client Addin](#hootsuite-client-addin)
+    * [Project Overview](#project-overview)
+      * [HootsuiteClientAddin Project](#hootsuiteclientaddin-project)
+      * [HootsuiteClientAddinInstaller](#hootsuiteclientaddininstaller)
+
 # Developer's Guide
 ## Overview
 
