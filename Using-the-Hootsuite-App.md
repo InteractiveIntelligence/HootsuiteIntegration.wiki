@@ -1,10 +1,14 @@
+# Table of Contents
+* [Using the Hootsuite App](#using-the-hootsuite-app)
+  * [Sending a post to ININ](#sending-a-post-to-inin)
+
 # Using the Hootsuite App
 ## Sending a post to ININ
 1. Find a post to send to the contact center. When hovering over the post, open the Hootsuite actions menu.
 
   [[img/hootsuite_4.png]]
 
-2. If prompted, log in. The session will be maintained while active in the Hootsuite dashboard. Note that the app will default to the default ICWS ports, based on the servername scheme, if no port is specified. This is 8018 for HTTP and 8019 for HTTPS.
+2. If prompted, log in using your CIC credentials (Windows domain credentials will not work here). The session will be maintained while active in the Hootsuite dashboard. Note that the app will default to the default ICWS ports, based on the servername scheme, if no port is specified. This is 8018 for HTTP and 8019 for HTTPS. Note that HTTP typically won't work because Hootsuite requires HTTPS for the dashboard, and most browsers will block HTTP communication on a site that is using HTTPS.
 
   [[img/hootsuite_1.png]]
 
