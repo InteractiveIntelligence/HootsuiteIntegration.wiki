@@ -1,3 +1,7 @@
+# Table of Contents
+* [Using the Hootsuite App](#using-the-hootsuite-app)
+  * [Sending a post to ININ](#sending-a-post-to-inin)
+
 # Using the Hootsuite App
 ## Sending a post to ININ
 1. Find a post to send to the contact center. When hovering over the post, open the Hootsuite actions menu.
