@@ -4,7 +4,7 @@
 
   [[img/hootsuite_4.png]]
 
-2. If prompted, log in. The session will be maintained while active in the Hootsuite dashboard. Note that the app will default to the default ICWS ports, based on the servername scheme, if no port is specified. This is 8018 for HTTP and 8019 for HTTPS.
+2. If prompted, log in using your CIC credentials (Windows domain credentials will not work here). The session will be maintained while active in the Hootsuite dashboard. Note that the app will default to the default ICWS ports, based on the servername scheme, if no port is specified. This is 8018 for HTTP and 8019 for HTTPS.
 
   [[img/hootsuite_1.png]]
 
