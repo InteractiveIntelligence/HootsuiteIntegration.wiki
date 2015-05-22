@@ -6,3 +6,6 @@
 # For Developers
 * [Developer's Guide](https://github.com/InteractiveIntelligence/HootsuiteIntegration/wiki/Developer's-Guide) [![Download PDF](wiki/img/pdficon_small.png)](docgen/Developer's-Guide.pdf)
 * [How to export this wiki](https://github.com/InteractiveIntelligence/HootsuiteIntegration/wiki/How-to-export-this-wiki) [![Download PDF](wiki/img/pdficon_small.png)](docgen/How-to-export-this-wiki.pdf)
+
+# Demo Video
+* [https://youtu.be/KBl88fN7BYk](https://youtu.be/KBl88fN7BYk)
