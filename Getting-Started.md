@@ -1,3 +1,9 @@
+# Table of Contents
+* [Overview](#overview)
+* [Deployment](#deployment)
+  * [Hosting the Plugin](#hosting-the-plugin)
+  * [Deploying the Hootsuite App](#deploying-the-hootsuite-app)
+
 # Overview
 
 The Hootsuite Integration is an open source starter project that provides functionality to send a social media interaction from Hootsuite to be ACD routed in the contact center. The project contains a plugin for Hootsuite and an addin for the .NET and Interaction Desktop clients. 
